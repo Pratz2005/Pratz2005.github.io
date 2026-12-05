@@ -7,20 +7,40 @@ nav: true
 nav_order: 5
 ---
 
-Music has been a big part of my life outside computer science. I've been **playing guitar for 7 years**.
+<p class="music-intro">
+Music has been a big part of my life outside computer science. I've been <strong>playing guitar for 7 years</strong>, and at NTU I've played on stage with three different groups.
+</p>
 
-- **President, NTU Indian Band.** I lead the band and perform with it as a guitarist.
-- **Guitarist, hall band.** Performing with my hall band at NTU.
-- **Percussionist, NTU Symphony Orchestra.** I've performed with the orchestra as a percussionist, and served as its Head of Logistics (Sep 2024 to Sep 2025), running weekly rehearsals and concert logistics.
+<div class="music-gallery">
+  <figure>
+    <img src="{{ '/assets/img/music/guitar_live.jpg' | relative_url }}" alt="Pratham playing electric guitar on stage" loading="eager">
+    <figcaption><strong>On guitar</strong>Live on stage</figcaption>
+  </figure>
+  <figure class="wide">
+    <img src="{{ '/assets/img/music/orchestra_percussion.jpg' | relative_url }}" alt="NTU Symphony Orchestra percussion section after a concert" loading="eager" style="object-position: center 60%;">
+    <figcaption><strong>NTU Symphony Orchestra</strong>Percussion section after a concert (I'm on the far right)</figcaption>
+  </figure>
+</div>
 
-<div class="row mt-4">
-    <div class="col-sm-5 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/music/guitar_live.jpg" title="Playing guitar on stage" alt="Pratham playing electric guitar on stage" class="img-fluid rounded z-depth-1" zoomable=true %}
-    </div>
-    <div class="col-sm-7 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/music/orchestra_percussion.jpg" title="NTU Symphony Orchestra percussion section" alt="NTU Symphony Orchestra percussion section after a concert" class="img-fluid rounded z-depth-1" zoomable=true %}
-    </div>
-</div>
-<div class="caption">
-    Left: on guitar. Right: with the NTU Symphony Orchestra percussion section after a concert (I'm on the far right).
-</div>
+## Roles
+
+<ul class="music-roles">
+  <li>
+    <span class="role-icon"><i class="fa-solid fa-guitar"></i></span>
+    <span class="role-title">President &amp; Guitarist</span>
+    <span class="role-org">NTU Indian Band</span>
+    <p>I lead the band and perform with it as a guitarist.</p>
+  </li>
+  <li>
+    <span class="role-icon"><i class="fa-solid fa-drum"></i></span>
+    <span class="role-title">Percussionist</span>
+    <span class="role-org">NTU Symphony Orchestra</span>
+    <p>Performed with the orchestra, and served as Head of Logistics (Sep 2024 to Sep 2025), running weekly rehearsals and concert logistics.</p>
+  </li>
+  <li>
+    <span class="role-icon"><i class="fa-solid fa-music"></i></span>
+    <span class="role-title">Guitarist</span>
+    <span class="role-org">Hall band</span>
+    <p>Performing with my hall band at NTU.</p>
+  </li>
+</ul>
