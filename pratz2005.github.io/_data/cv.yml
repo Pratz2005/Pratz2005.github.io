@@ -1,0 +1,97 @@
+cv:
+  name: Pratham Prashant Mehra
+  label: Computer Science, Nanyang Technological University
+  email: mehr0004@e.ntu.edu.sg
+  location: Singapore
+
+  social_networks:
+    - network: GitHub
+      username: Pratz2005
+    - network: LinkedIn
+      username: pratham-mehra-2675b6243
+
+  sections:
+    Education:
+      - institution: Nanyang Technological University
+        location: Singapore
+        url: https://www.ntu.edu.sg/
+        area: Computer Science, Minor in Business
+        studyType: B.Eng.
+        start_date: 2023
+        end_date: 2027
+        highlights:
+          - "CGPA 4.71/5.00, First Class Honours (expected)"
+          - "Coursework: Data Structures and Algorithms, Operating Systems, Machine Learning, Deep Learning, Artificial Intelligence, Natural Language Processing, Advanced Computer Architecture, Advanced Computer Networks, Introduction to Quantum Computing, Computer Security, Object Oriented Programming (Java, C++)"
+
+    Experience:
+      - company: Panasonic R&D Center Singapore
+        position: AI Research Intern
+        location: Singapore
+        start_date: 2026-01
+        end_date: 2026-05
+        highlights:
+          - "Built and optimised a multimodal video-summarisation pipeline (VLM, face recognition, audio-to-text, multi-agent LLM) to run within the client's **24GB VRAM** GPU limit, tested on a **V100** GPU, using **vLLM** and **PyTorch SDPA** (flash attention is unsupported on V100) to fit every component within the memory budget."
+          - "Reproduced published **VLM architectures** and benchmarked vision models for **open-vocabulary, open-world and few-shot detection** under domain-shift and zero-shot settings to assess real-world viability for the team."
+          - "Led research on multimodal data fusion and multi-agent LLM frameworks with PyTorch, Hugging Face and LangChain to guide the pipeline design."
+
+      - company: Topo (Backed by BLOCK71 Global)
+        position: Agentic AI Software Developer Intern
+        location: Singapore
+        start_date: 2025-05
+        end_date: 2025-08
+        highlights:
+          - "Developed modular agentic LLM workflows (FastAPI, WebSockets, LangChain) for structured section generation, and automated RAGAS benchmarking across 20+ test cases to measure RAG quality."
+          - "Optimised slow dashboard rendering by implementing parallel async chart loading with granular error handling, cutting widget refresh latency by 50% under load."
+          - "Designed CI-ready test automation reaching 92% Pytest backend and 86% Playwright frontend coverage, validating APIs, DTO schemas and real-time WebSocket collaboration flows."
+          - "Contributed to the PostgreSQL data layer (SQLAlchemy, Alembic), Docker and GCP deployment."
+
+      - company: Nanyang Technological University
+        position: Undergraduate Research Assistant
+        location: Singapore
+        start_date: 2024-08
+        end_date: 2025-06
+        highlights:
+          - "Designed a Chain-of-Thought pipeline to test whether LLMs can solve the Abstraction and Reasoning Challenge, extracting interpretable action sequences on grid-based ARC tasks directly from the LLM with no regex or post-processing."
+          - "Evaluated DeepSeek-7B on few-shot generalisation and analysed its failure modes, identifying key gaps in abstraction and spatial reasoning."
+
+    Volunteer:
+      - company: NTU Tennis Club
+        position: Head of Logistics
+        location: Singapore
+        start_date: 2025-09
+        end_date: 2026-09
+        highlights:
+          - "Automated weekly court allocation with a script that assigns players to courts by skill level, and handled court bookings for every session."
+          - "Organised the start-of-year club bonding and helped organise the Clay vs Grass and pickleball events."
+
+      - company: NTU Symphony Orchestra
+        position: Head of Logistics
+        location: Singapore
+        start_date: 2024-09
+        end_date: 2025-09
+        highlights:
+          - "Ran every weekly practice session end to end, managing room bookings and instruments."
+          - "Handled concert venue bookings for 2 concerts a year and coordinated schedules between players and the conductor."
+
+    Projects:
+      - name: "cAIber: Threat Intelligence Platform"
+        date: 2025-09
+        summary: "Python, FastAPI, Neo4j. Automated the security intelligence cycle, from knowledge graphs to attack path modelling, on a microservices backend. 3rd place, Future of Work: GenAI Augmentation Challenge 2025 (NTU CCDS iLab and A*STAR CFAR)."
+      - name: Continuous Batching Engine
+        summary: "From-scratch LLM serving engine modelled on vLLM and SGLang, with a paged KV cache, continuous batching with chunked prefill under a shared token budget, and recompute preemption. Validated with 12 unit tests."
+      - name: ECG Arrhythmia Classification with Deep Learning
+        summary: "Compared 1D-CNN, LSTM, CNN-RNN and attention hybrids on 109k+ heartbeats, reaching 99% accuracy and 0.93 macro F1; used SHAP to confirm clinically relevant features."
+      - name: Singapore HDB Resale Price Prediction
+        summary: "Analysed 800,000+ HDB resale transactions (1990 to 2021) and compared regression and tree-based models to predict price trends and surface the main price drivers."
+
+    Skills:
+      - name: Languages
+        keywords: [Python, Java, C, C++, TypeScript, JavaScript, HTML, CSS]
+      - name: ML and LLM Systems
+        keywords: [PyTorch, TensorFlow, vLLM, Hugging Face, LangChain, LangGraph, CrewAI, LiteLLM, MCP, OpenCV, scikit-learn, RAGAS]
+      - name: Backend and Tools
+        keywords: [FastAPI, PostgreSQL, Neo4j, SQLAlchemy, Alembic, Docker, GCP, React.js, Next.js, Node.js, Playwright, Pytest, Git, Supabase, Firebase]
+
+    Interests:
+      - name: Music
+        keywords: [Guitar (7 years), President of NTU Indian Band, Percussion with NTU Symphony Orchestra]
