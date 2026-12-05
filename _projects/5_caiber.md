@@ -10,4 +10,4 @@ category: systems
 
 **Stack:** Python, FastAPI, Neo4j
 
-Built the entire platform to automate the manual security intelligence cycle, from **knowledge graphs** to **attack path modelling**, on a microservices backend.
+Built the platform to automate the manual security intelligence cycle, from **knowledge graphs** to **attack path modelling**, on a microservices backend.

@@ -30,7 +30,7 @@ cv:
         start_date: 2026-01
         end_date: 2026-05
         highlights:
-          - "Built and optimised a multimodal video-summarisation pipeline (VLM, face recognition, audio-to-text, multi-agent LLM) to run within the client's **24GB VRAM** GPU limit, tested on a **V100** GPU, using **vLLM** and **PyTorch SDPA** (flash attention is unsupported on V100) to fit every component within the memory budget."
+          - "Built and optimised a multimodal video-summarisation pipeline (VLM, face recognition, audio-to-text, multi-agent LLM) to run within the client's **24GB VRAM** GPU limit, tested on a **V100** GPU, using **vLLM** and **PyTorch SDPA** to fit every component within the memory budget."
           - "Reproduced published **VLM architectures** and benchmarked vision models for **open-vocabulary, open-world and few-shot detection** under domain-shift and zero-shot settings to assess real-world viability for the team."
           - "Led research on multimodal data fusion and multi-agent LLM frameworks with PyTorch, Hugging Face and LangChain to guide the pipeline design."
 
